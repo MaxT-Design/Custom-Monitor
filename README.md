@@ -14,7 +14,7 @@ All panels need a driverboard to be connected to a computer, the HDMI and Displa
 Other materials include the material used to 3D print. This project was only able to be done thanks to the university of Southamptons lab and technicians who very kindly helped me with printing and let me discuss this project with them.
 
 Design & CAD:
-The design is split into 2, the base that houses the panel, and on its back holds the display board, buttons and inverter, and the cover which hides the pannel by covering it which also encloses the panel, stopping it from falling out. In fusion, I used the hybrid design as it let me import and edit parts during development, a feature I found helpful since the assembly only let me import components. I designed simple versions of the parts I'll need to attach, and built around them. I imported a model for the monitor bracket, and had drawn a rough design for what I wanted
+The design is split into 2, the base that houses the panel, and on its back holds the display board, buttons and inverter, and the cover which hides the pannel by covering it which also encloses the panel, stopping it from falling out. In fusion, I used the hybrid design as it let me import and edit parts during development, a feature I found helpful since the assembly only let me import components. I designed simple versions of the parts I'll need to attach, and built around them. I imported a model for the monitor bracket, and had drawn a rough design for how I wanted the parts placed. I also left space for a possible raspberry pi attachment that let me mount a pi on the back, letting me test and debug any RPI.
 
 Build Log:
 
