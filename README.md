@@ -1,2 +1,8 @@
 # Custom-Monitor
 Documenting the process throughout the custom monitor project. This was a summer project, and the first time making a monitor.
+
+Project overview:
+This project began after taking apart an old family laptop, specifically the SONY VAIO PCG-71312M (2010/2011). This thing is OLD, rocking windows 7, 3GB of RAM and a CORE I3 M330 with 2.13GHZ clock speed, it was clear this laptop wasn't winning any awards. That being said, a deepdive of DIY youtube encouraged me to take a deeper look inside this laptop and find anything that could still be useful. Most I've found no use for like the motherboard, cpu and ram, others like the HDD I found were still healthy, so I used it in my Home server setup as extra storage (it actually was what started my homelabbing hobby). However the display may of been old, but it was still massive, its 15.6" size still stood up next to my current monitors and I thought it would be interesting to turn it into an extra monitor. 
+
+The monitor was a 15.6" CCFL-backlit TN LCD at 1366×768 resolution. TN's have a noticable weakness, viewing angle can washout the color and brightness. I can still justify it as a PC monitor since it'll be static so as long as I fix it in a good position it should be fine. If I was designing a GOOD monitor I would almost certainly pick another screen, but its important to remember I want a relatively cheap project to work on, and recycling an old display is better for the enviroment than ordering a new monitor. I'm doing this mostly to practice 3D printing a case, since I haven't printed in a while and I've never been an expert. I also wanted to learn Autodesk Fusion since it an industry standard and its good practice for my indiviual project next year.
+
